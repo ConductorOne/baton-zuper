@@ -205,12 +205,12 @@ func TestGetUserByID(t *testing.T) {
 		httpClient, _ := uhttp.NewBaseHttpClientWithContext(ctx, &http.Client{})
 		client := NewClient(ctx, server.URL, "dummy-token", httpClient)
 
-		user, annos, err := client.GetUserByID(ctx, "c3dea3e3-8bc3-459f-aaeb-04fd6f501fa5")
+		user, annos, err := client.GetUserByID(ctx, "00000000-0000-0000-0000-000000000001")
 		assert.NoError(t, err)
 		assert.NotNil(t, user)
-		assert.Equal(t, "Ramon", user.FirstName)
-		assert.Equal(t, "Mendoza", user.LastName)
-		assert.Equal(t, "Ramon.Mendoza@Powin.com", user.Email)
+		assert.Equal(t, "Jane", user.FirstName)
+		assert.Equal(t, "Doe", user.LastName)
+		assert.Equal(t, "jane.doe@example.com", user.Email)
 		assert.IsType(t, annotations.Annotations{}, annos)
 	})
 
