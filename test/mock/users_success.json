@@ -1,21 +1,21 @@
 [
   {
-    "user_uid": "c3dea3e3-8bc3-459f-aaeb-04fd6f501fa5",
-    "first_name": "Ramon",
-    "last_name": "Mendoza",
-    "email": "Ramon.Mendoza@Powin.com",
+    "user_uid": "00000000-0000-0000-0000-000000000001",
+    "first_name": "Jane",
+    "last_name": "Doe",
+    "email": "jane.doe@example.com",
     "is_active": false,
     "is_deleted": false,
-    "designation": "Director of Field Operations",
-    "emp_code": "0098",
-    "created_at": "2022-12-16T16:32:47.000Z",
-    "updated_at": "2025-05-15T22:33:03.000Z",
+    "designation": "Field Technician",
+    "emp_code": "0001",
+    "created_at": "2024-01-01T00:00:00.000Z",
+    "updated_at": "2024-01-02T00:00:00.000Z",
     "role": {
       "role_name": "Field Executive"
     },
     "access_role": {
-      "access_role_name": "Zuper Manager",
-      "role_description": "Supervisor or Managerial functions; All Zuper Permissions"
+      "access_role_name": "Example Access Role",
+      "role_description": "Example access role description"
     }
   }
 ]
